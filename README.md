@@ -27,8 +27,23 @@ Some prompts to answer:
 - How does your `Recommender` compute a score for each song
 - How do you choose which songs to recommend
 
-You can include a simple diagram or bullet list if helpful.
+### Song features
 
+Each `Song` stores its `id`, `title`, `artist`, `genre`, `mood`, `energy`, `tempo_bpm`, `valence`, `danceability`, and `acousticness`. Genre and mood are categorical features; energy, tempo, valence, danceability, and acousticness are numerical. The ID, title, and artist identify or describe the track, but are not currently preference features in the scoring design.
+
+### User profile
+
+The `UserProfile` currently stores a favorite genre, favorite mood, target energy, and whether the user likes acoustic music. The profile does not yet include preferences for every numerical song feature or weights for individual features.
+
+### Scoring rule
+
+The intended scoring rule compares each song with the user's preferences. Genre and mood can receive match scores, while numerical features can receive higher similarity scores when their values are closer to the user's target. Feature weights can express relative importance; for example, genre can count more than mood. The weighted feature scores are combined into one score, where a higher score means a closer match.
+
+This scoring logic is not implemented yet: the scoring functions in `src/recommender.py` are still TODOs.
+
+### Ranking rule
+
+The intended ranking rule sorts songs by their scores from highest to lowest and recommends the top `k` songs. Thus, the first song has the highest score, and each following song has the next-highest score. The current `Recommender.recommend` method returns the first `k` songs without scoring or sorting them; the functional ranking method is also still a TODO.
 ---
 
 ## Getting Started
@@ -117,6 +132,5 @@ Write 1 to 2 paragraphs here about what you learned:
 
 - about how recommenders turn data into predictions
 - about where bias or unfairness could show up in systems like this
-
 
 
