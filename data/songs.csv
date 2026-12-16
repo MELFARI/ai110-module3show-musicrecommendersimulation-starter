@@ -9,3 +9,11 @@ id,title,artist,genre,mood,energy,tempo_bpm,valence,danceability,acousticness
 8,Night Drive Loop,Neon Echo,synthwave,moody,0.75,110,0.49,0.73,0.22
 9,Focus Flow,LoRoom,lofi,focused,0.40,80,0.59,0.60,0.78
 10,Rooftop Lights,Indigo Parade,indie pop,happy,0.76,124,0.81,0.82,0.35
+11,Island Postcard,Coral Avenue,reggae,nostalgic,0.58,92,0.73,0.81,0.32
+12,Paper Kingdom,June Harbor,classical,serene,0.22,68,0.44,0.18,0.94
+13,Backroad Bloom,The Cedar Lines,country,hopeful,0.67,104,0.78,0.66,0.48
+14,Iron Horizon,Black Meridian,metal,rebellious,0.96,168,0.31,0.52,0.03
+15,Saturday Parade,Golden Static,funk,playful,0.79,116,0.88,0.93,0.21
+16,Soft Landing,Velvet Current,soul,romantic,0.46,74,0.72,0.42,0.67
+17,Blue Lanterns,Marrow Bay,blues,melancholic,0.39,86,0.28,0.47,0.73
+18,Cloud Atlas,Glass Orchard,dream pop,dreamy,0.51,98,0.63,0.57,0.55
