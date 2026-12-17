@@ -37,7 +37,7 @@ The object-oriented `UserProfile` currently stores a favorite genre, favorite mo
 
 ### Scoring rule
 
-The scoring recipe gives each song a score out of 100. An exact genre match adds 30 points, and an exact mood match adds 25 points, so these preferences have the biggest impact. Each numerical feature—energy, tempo, valence, danceability, and acousticness—can add up to 9 points, depending on how close it is to the user's target.
+The scoring recipe gives each song a score out of 100: an exact genre match adds 30 points, an exact mood match adds 25 points, and each numerical feature—energy, tempo, valence, danceability, and acousticness—can add up to 9 points based on closeness to the user's target.
 
 For each numerical feature, calculate its closeness points with:
 
@@ -91,7 +91,7 @@ You can add more tests in `tests/test_recommender.py`.
 
 ## Sample Recommendation Output
 
-Example output from the recommender:
+Example output for one profile (the CLI generates three random profiles each run, so its output varies):
 
 ```text
 Top recommendations:
@@ -116,7 +116,7 @@ Because: Genre mismatch (+0.0); Mood mismatch (+0.0); Energy closeness (+8.5); T
 
 ## Experiments You Tried
 
-Use this section to document the experiments you ran. For example:
+The mood-match contribution was temporarily disabled to compare its effect on ranking. Re-enabling it restores the original scoring scale of up to 100 points.
 
 - What happened when you changed the weight on genre from 2.0 to 0.5
 - What happened when you added tempo or valence to the score
